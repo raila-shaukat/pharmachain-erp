@@ -53,6 +53,3 @@ npm run dev
 ```
 Open the link shown in the terminal.
 
-
-## Testing
-See `Backend/TESTING_GUIDE.md` for a step-by-step test plan of every module.
