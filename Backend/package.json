@@ -1,0 +1,26 @@
+{
+  "name": "pharmacy-chain-system",
+  "version": "2.0.0",
+  "description": "Enterprise Systems semester project - Pharmacy Chain Management System (Node.js + Express + MySQL)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js",
+    "db:init": "node database/initDb.js",
+    "seed": "node seed/seed.js",
+    "setup": "node database/initDb.js && node seed/seed.js",
+    "test": "node --test",
+    "seed:demo": "node seed/demoData.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "bcrypt": "^5.1.1",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.2.0",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.11.0",
+    "node-cron": "^3.0.3"
+  }
+}

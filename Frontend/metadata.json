@@ -1,0 +1,6 @@
+{
+  "name": "PharmaChain Enterprise",
+  "description": "Pharmacy Chain Management System frontend integrated with Node.js, Express, and MySQL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
