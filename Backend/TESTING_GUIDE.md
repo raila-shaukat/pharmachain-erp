@@ -1,10 +1,8 @@
-# PharmaChain - Complete Testing Guide (Roman Urdu + English)
+# PharmaChain - Complete Testing Guide 
 
-Har step ke saamne **Expected** likha hai. Jo expected se alag ho, usay "Problem list" mein likh lein
-(screen ka screenshot + browser ka F12 > Console error + Backend terminal ka error).
+
 
 ---
-## 0. Tayyari (ek dafa)
 ```bash
 cd Backend
 npm install
@@ -14,7 +12,6 @@ npm start            # terminal khula rakhein (errors yahin dikhte hain)
 ```
 Doosre terminal mein: `cd Frontend` > `npm install` > `npm run dev` > browser mein dikhaya gaya link kholein.
 
-**Sab kuch dobara fresh karna ho:** MySQL mein `DROP DATABASE pharmacy_chain;` phir `npm run setup` aur `npm run seed:demo`.
 
 ### Login accounts
 | Role | Email | Password |
@@ -25,10 +22,10 @@ Doosre terminal mein: `cd Frontend` > `npm install` > `npm run dev` > browser me
 
 Branch 1 = Rawalpindi, Branch 2 = Islamabad, Branch 3 = Lahore.
 
-### Demo data mein kya hai (taake aap ko pata ho kya dikhna chahiye)
-- 5 + 16 = **21 medicines** (kuch "Prescription needed")
-- **4 suppliers**, har branch ke **6 customers** (18 total)
-- Har branch mein stock: kuch **low stock** (20 ya kam), kuch **expiring soon** (60 din ke andar), 1 **expired** batch (Paracetamol), 1 **zero quantity** batch (ORS)
+### Demo data 
+- 5 + 16 = **21 medicines** ("Prescription needed")
+- **4 suppliers**, Every branch has ke **6 customers** (18 total)
+- Every branch has stock: some **low stock** (less than 20 ), some **expiring soon** (under 60 days ), 1 **expired** batch (Paracetamol), 1 **zero quantity** batch (ORS)
 - **4 purchase orders**: 2 PENDING, 1 CANCELLED, 1 RECEIVED
 - **2 transfers**: 1 PENDING (Branch 1 > Branch 2, Vitamin C x15), 1 REJECTED
 - **27 sales** pichhle 25 din ki, **18 finance records** (income + expense)
