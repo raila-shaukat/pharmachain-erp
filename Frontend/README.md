@@ -1,20 +1,20 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+PharmaChain - Frontend
 
-# Run and deploy your AI Studio app
+React + TypeScript + Vite + Tailwind CSS user interface for the PharmaChain pharmacy ERP. It talks to the Express + MySQL API in the Backend folder.
 
-This contains everything you need to run your app locally.
+Run locally
+Start the backend first (see ../Backend/README.md), it runs on http://localhost:3000.
+In this folder:
+bash
+npm install
+npm run dev
+Open the link shown in the terminal. In development, API calls are forwarded to the backend automatically (see vite.config.ts).
+Optional settings
 
-View your app in AI Studio: https://ai.studio/apps/56a279a8-6b0d-46d6-b497-6f0d45a76bb4
+Copy .env.example to .env only if your backend runs on a different address, and set VITE_API_BASE_URL.
 
-## Run Locally
+Build for production
+bash
+npm run build
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+The output is created in the dist folder.
