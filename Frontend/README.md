@@ -1,8 +1,8 @@
-PharmaChain - Frontend
+*PharmaChain - Frontend*
 
 React + TypeScript + Vite + Tailwind CSS user interface for the PharmaChain pharmacy ERP. It talks to the Express + MySQL API in the Backend folder.
 
-Run locally
+*Run locally*
 Start the backend first (see ../Backend/README.md), it runs on http://localhost:3000.
 In this folder:
 bash
